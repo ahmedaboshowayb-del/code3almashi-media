@@ -1,47 +1,250 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كود ع الماشي | برمجة و AI</title>
-<meta name="description" content="برمجة وAI بالعامي، ع الماشي. بايثون من الصفر، أدوات AI، وأتمتة.">
-<meta property="og:title" content="كود ع الماشي"><meta property="og:description" content="برمجة وAI بالعامي، ع الماشي"><meta property="og:image" content="avatar.png"><link rel="icon" href="avatar.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كود ع الماشي | برمجة و AI بالعامي</title>
+<meta name="description" content="برمجة وAI بالعامي، ع الماشي. بايثون من الصفر، أدوات AI، وأنظمة أتمتة.">
+<meta property="og:title" content="كود ع الماشي">
+<meta property="og:description" content="برمجة وAI بالعامي، ع الماشي. والصفحة كلها شغّالة أوتوماتيك.">
+<meta property="og:image" content="https://ahmedaboshowayb-del.github.io/code3almashi-media/avatar.png">
+<link rel="icon" href="avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
-*{margin:0;padding:0;box-sizing:border-box}:root{--o:#FF5B1F;--n:#0B1023}
-body{background:var(--n);color:#fff;font-family:'IBM Plex Sans Arabic',sans-serif}
-.hero{background:var(--o);color:var(--n);padding:44px 24px 70px;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#0000001c 1.5px,transparent 1.5px);background-size:22px 22px}
-.top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}
-.logo{width:56px;height:56px;border-radius:50%;background:var(--n);color:var(--o);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px}
-.hd{font-family:'JetBrains Mono';font-size:14px;direction:ltr}
-h1{position:relative;z-index:1;font-size:54px;line-height:1.1;margin-top:34px}
-h1 span{color:#fff}
-.sub{position:relative;z-index:1;font-size:18px;margin-top:14px;color:#2B0F05;line-height:1.6}
-.wrap{padding:0 18px 40px;margin-top:-38px;position:relative;z-index:2;max-width:480px;margin-inline:auto}
-.card{background:#121937;border:1.5px solid #26305C;border-radius:22px;padding:20px}
-.k{font-family:'JetBrains Mono';color:var(--o);font-size:13px;direction:ltr;text-align:left}
-.card h2{font-size:24px;margin-top:6px}.card p{color:#AEB4C8;font-size:15px;margin-top:4px;line-height:1.6}
-form{display:flex;flex-direction:column;gap:10px;margin-top:16px}
-input,textarea,select{background:var(--n);border:1.5px solid #26305C;border-radius:12px;padding:13px 14px;color:#fff;font:inherit;font-size:15px}
-textarea{min-height:90px;resize:vertical}
-button{background:var(--o);color:var(--n);border:0;border-radius:12px;padding:15px;font:inherit;font-weight:700;font-size:17px}
-.row{display:flex;gap:10px;margin-top:12px}
-a.mini{flex:1;background:#121937;border:1.5px solid #26305C;border-radius:18px;padding:16px;color:#fff;text-decoration:none}
-a.mini b{display:block;font-size:17px}a.mini small{color:#AEB4C8;font-size:13px}
-a.mini .k{margin-bottom:8px}
-.msg{margin-top:12px;font-size:15px;line-height:1.6;display:none}.msg.ok{display:block;color:#2EE6D6}.msg.err{display:block;color:#F09595}button:disabled{opacity:.6}
-.hp{display:none}
-footer{text-align:center;color:#5f6890;font-size:13px;margin-top:26px}
-</style></head><body>
-<div class="hero"><div class="top"><div class="logo">ك_</div><div class="hd">@code.3almashi</div></div>
-<h1>كود<br><span>ع الماشي.</span></h1><p class="sub">برمجة وAI بالعامي. والصفحة كلها شغّالة أوتوماتيك بنظام بنيناه.</p></div>
-<div class="wrap">
-<div class="card"><div class="k">$ request --automation</div><h2>بدك نظام متل هاد؟</h2><p>أتمتة، بوتات AI، تطبيقات ويب وموبايل. احكيلنا شو بدك، ومنرد عليك خلال يوم.</p>
-<form id="f"><input name="name" placeholder="اسمك" required><input type="email" name="email" placeholder="إيميلك" required><select name="type" required><option value="" disabled selected>شو نوع المشروع؟</option><option>أتمتة سوشال ميديا</option><option>بوت أو أداة AI</option><option>موقع أو تطبيق</option><option>شي تاني</option></select><textarea name="message" placeholder="احكيلنا باختصار عن فكرتك" required></textarea><input class="hp" name="_honey" tabindex="-1" autocomplete="off"><button id="sb">ابعت الطلب ←</button></form><div class="msg" id="m"></div></div>
-<div class="row"><a class="mini" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener"><div class="k">01</div><b>بايثون من الصفر</b><small>كل اثنين</small></a><a class="mini" href="https://github.com/ahmedaboshowayb-del" target="_blank" rel="noopener"><div class="k">&lt;/&gt;</div><b>GitHub</b><small>الكود المفتوح</small></a></div>
-<footer>صُنعت ع الماشي</footer></div><script>
-const ENDPOINT="https://formsubmit.co/ajax/ahmed.abo.showayb@gmail.com";
-const f=document.getElementById('f'),m=document.getElementById('m'),sb=document.getElementById('sb');
-f.addEventListener('submit',async e=>{e.preventDefault();if(f._honey.value)return;sb.disabled=true;sb.textContent='عم نبعت…';m.className='msg';
- const d=Object.fromEntries(new FormData(f));delete d._honey;d._subject='طلب جديد من صفحة كود ع الماشي: '+d.type;d._template='table';
- try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
-  if(!r.ok)throw 0;f.reset();m.textContent='وصلنا طلبك ✓ منرد عليك على الإيميل خلال يوم.';m.className='msg ok';}
- catch(_){m.textContent='صار خطأ بالإرسال. جرّب كمان مرة بعد شوي.';m.className='msg err';}
- sb.disabled=false;sb.textContent='ابعت الطلب ←';});
-</script></body></html>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--o:#FF5B1F;--o2:#FF7A45;--n:#0B1023;--n2:#0F1530;--c:#121937;--b:#222B52;--t:#AEB4C8;--m:#6F7899;--cy:#2EE6D6;--r:22px}
+html{scroll-behavior:smooth}
+body{background:var(--n);color:#fff;font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.mono{font-family:'JetBrains Mono',monospace;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#ffffff10 1.5px,transparent 1.5px);background-size:30px 30px;pointer-events:none;-webkit-mask-image:linear-gradient(#000 40%,transparent);mask-image:linear-gradient(#000 40%,transparent)}
+nav{position:sticky;top:0;z-index:50;background:#0B1023e6;backdrop-filter:blur(12px);border-bottom:1px solid var(--b)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:18px}
+.brand img{width:40px;height:40px;border-radius:50%}
+.navlinks{display:flex;gap:30px;color:var(--t);font-size:15px}
+.navlinks a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:14px;padding:13px 22px;font-weight:700;font-size:16px;transition:transform .15s,background .15s,border-color .15s;border:1.5px solid transparent;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn-o{background:var(--o);color:var(--n)}
+.btn-o:hover{background:var(--o2)}
+.btn-g{border-color:var(--b);color:#fff;background:var(--c)}
+.btn-g:hover{border-color:var(--o)}
+.btn-sm{padding:10px 16px;font-size:14px;border-radius:12px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.hero{position:relative;padding:90px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;background:var(--o);filter:blur(160px);opacity:.16;top:-260px;right:-160px}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;background:#FF5B1F1a;border:1px solid #FF5B1F55;color:var(--o);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:500}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--o);box-shadow:0 0 0 0 #FF5B1F;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 10px #FF5B1F00}100%{box-shadow:0 0 0 0 #FF5B1F00}}
+h1{font-size:clamp(44px,6.4vw,80px);line-height:1.08;margin-top:22px;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--o)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--t);margin-top:22px;max-width:560px}
+.ctas{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin-top:40px;padding-top:26px;border-top:1px solid var(--b)}
+.stats b{display:block;font-size:26px}
+.stats span{color:var(--m);font-size:14px}
+.term{background:var(--n2);border:1px solid var(--b);border-radius:var(--r);overflow:hidden;box-shadow:0 30px 80px -20px #000a}
+.tbar{display:flex;align-items:center;gap:8px;padding:14px 18px;border-bottom:1px solid var(--b);background:#0D1330;direction:ltr}
+.tbar i{width:12px;height:12px;border-radius:50%;display:block}
+.tbar span{margin-left:10px;color:var(--m);font-size:13px}
+.tbody{padding:22px 22px 26px;font-size:15px;line-height:2;direction:ltr;text-align:left}
+.tbody .p{color:var(--o)} .tbody .d{color:var(--m)} .tbody .k{color:var(--cy)}
+.tl{opacity:0;transform:translateX(-8px);animation:in .4s forwards}
+@keyframes in{to{opacity:1;transform:none}}
+.cur{display:inline-block;width:9px;height:18px;background:var(--o);vertical-align:-3px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.tfoot{display:flex;align-items:center;gap:12px;margin:0 22px 22px;padding:14px 16px;border-radius:14px;background:#FF5B1F14;border:1px solid #FF5B1F44;font-size:15px}
+.tfoot .dot{width:10px;height:10px;border-radius:50%;background:var(--cy);flex:none}
+section{padding:90px 0;position:relative}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:40px;flex-wrap:wrap}
+.sh small{color:var(--o);font-size:14px}
+.sh h2{font-size:clamp(30px,3.6vw,44px);line-height:1.2;margin-top:6px}
+.sh p{color:var(--t);max-width:440px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:var(--r);overflow:hidden;transition:border-color .2s,transform .2s;display:block}
+.card:hover{border-color:#FF5B1F88;transform:translateY(-4px)}
+.thumb{aspect-ratio:4/5;background:#000;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.cbody{padding:20px 22px 24px}
+.tag{display:inline-block;font-size:13px;color:var(--o);background:#FF5B1F18;border-radius:8px;padding:3px 10px}
+.card h3{font-size:21px;margin-top:10px}
+.card p{color:var(--t);font-size:15px;margin-top:6px}
+.svc .card{padding:28px}
+.svc .ico{width:52px;height:52px;border-radius:16px;background:#FF5B1F18;color:var(--o);display:flex;align-items:center;justify-content:center}
+.svc .ico svg.i{width:26px;height:26px}
+.svc h3{margin-top:20px}
+.svc ul{list-style:none;margin-top:16px;display:flex;flex-direction:column;gap:8px;color:var(--t);font-size:15px}
+.svc li::before{content:"✓";color:var(--cy);margin-left:8px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step{background:var(--c);border:1px solid var(--b);border-radius:var(--r);padding:24px}
+.step .n{font-size:14px;color:var(--o)}
+.step h4{font-size:19px;margin-top:10px}
+.step p{color:var(--t);font-size:14px;margin-top:6px}
+.contact{background:var(--o);color:var(--n);border-radius:32px;padding:56px;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#0000001a 1.5px,transparent 1.5px);background-size:24px 24px;pointer-events:none}
+.contact>*{position:relative}
+.contact h2{font-size:clamp(32px,4vw,48px);line-height:1.15;margin-top:6px}
+.contact .lead{color:#2B0F05;margin-top:16px}
+.contact ul{list-style:none;margin-top:26px;display:flex;flex-direction:column;gap:10px;font-weight:500}
+.contact li{display:flex;gap:10px;align-items:center}
+form{background:var(--n);color:#fff;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:14px;box-shadow:0 30px 60px -20px #0006}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{font-size:13px;color:var(--t);display:block;margin-bottom:6px}
+input,select,textarea{width:100%;background:var(--c);border:1.5px solid var(--b);border-radius:12px;padding:13px 14px;color:#fff;font:inherit;font-size:15px;outline:none;transition:border-color .15s}
+input:focus,select:focus,textarea:focus{border-color:var(--o)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+.note{font-size:13px;color:var(--m);text-align:center}
+.ok{display:none;background:#2EE6D61a;border:1px solid #2EE6D655;color:var(--cy);border-radius:14px;padding:14px 16px;font-weight:500}
+body.sent .ok{display:block}
+footer{padding:40px 0 50px;color:var(--m);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--b);padding-top:28px}
+footer .soc{display:flex;gap:10px}
+footer .soc a{width:42px;height:42px;border-radius:12px;border:1px solid var(--b);display:flex;align-items:center;justify-content:center;color:var(--t)}
+footer .soc a:hover{color:var(--o);border-color:var(--o)}
+@media(max-width:900px){
+  .navlinks{display:none}
+  .hero{padding:56px 0 40px}
+  .hero .wrap,.contact{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  section{padding:60px 0}
+  .contact{padding:32px 22px;border-radius:26px}
+  .stats{gap:22px}
+}
+@media(max-width:520px){.steps,.row2{grid-template-columns:1fr}.series .thumb{aspect-ratio:16/11}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="avatar.png" alt="">كود ع الماشي</a>
+  <div class="navlinks"><a href="#content">المحتوى</a><a href="#services">شو منبني</a><a href="#how">كيف بتشتغل الصفحة</a><a href="#contact">تواصل</a></div>
+  <a class="btn btn-o btn-sm" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener">
+    <svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg>تابعنا</a>
+</div></nav>
+
+<header class="hero"><div class="dots"></div><div class="wrap">
+  <div>
+    <span class="kicker"><span class="pulse"></span>صفحة بيديرها AI، بإشراف إنسان</span>
+    <h1>كود<br><em>ع الماشي.</em></h1>
+    <p class="lead">برمجة وذكاء اصطناعي بالعامي، بدقيقة وبكود حقيقي. والصفحة نفسها شغّالة أوتوماتيك بنظام إحنا بنيناه: من الفكرة للتصميم للنشر.</p>
+    <div class="ctas">
+      <a class="btn btn-o" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener">تابع على انستجرام
+        <svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+      <a class="btn btn-g" href="#contact">بدك نظام متل هاد؟</a>
+    </div>
+    <div class="stats">
+      <div><b>4</b><span>بوستات بالأسبوع</span></div>
+      <div><b>100%</b><span>عامي ومفهوم</span></div>
+      <div><b>0</b><span>حكي فاضي</span></div>
+    </div>
+  </div>
+
+  <div class="term" aria-label="مثال لتشغيل نظام النشر">
+    <div class="tbar mono"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i><span>~/code3almashi</span></div>
+    <div class="tbody mono">
+      <div class="tl" style="animation-delay:.2s"><span class="p">$</span> ./code3almashi --today</div>
+      <div class="tl" style="animation-delay:.9s"><span class="d">› topic  </span> list-comprehension <span class="k">✓</span></div>
+      <div class="tl" style="animation-delay:1.5s"><span class="d">› write  </span> 6 slides + caption <span class="k">✓</span></div>
+      <div class="tl" style="animation-delay:2.1s"><span class="d">› design </span> render 6/6 <span class="k">✓</span></div>
+      <div class="tl" style="animation-delay:2.7s"><span class="d">› review </span> approved by human <span class="k">✓</span></div>
+      <div class="tl" style="animation-delay:3.3s"><span class="d">› publish</span> Wed 19:00 <span class="k">✓</span></div>
+      <div class="tl" style="animation-delay:3.9s"><span class="p">$</span> <span class="cur"></span></div>
+    </div>
+    <div class="tfoot"><span class="dot"></span>النظام بيشتغل كل يوم الساعة 7 المسا بتوقيت القاهرة</div>
+  </div>
+</div></header>
+
+<section id="content" class="series"><div class="wrap">
+  <div class="sh"><div><small class="mono">$ ls content/</small><h2>سلاسل ثابتة، كل أسبوع</h2></div>
+    <p>محتوى قصير بتحفظه وبترجعله: تعلّم من الصفر، تريكات بتوفّر وقت، وأخبار AI اللي فعلاً بتهمك.</p></div>
+  <div class="grid3">
+    <a class="card" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener">
+      <div class="thumb"><img src="assets/ep1.jpg" alt="غلاف حلقة بايثون من الصفر" loading="lazy"></div>
+      <div class="cbody"><span class="tag">كل اثنين</span><h3>بايثون من الصفر</h3><p>سلسلة مرقّمة بتاخدك من أول سطر لأول مشروع.</p></div></a>
+    <a class="card" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener">
+      <div class="thumb"><img src="assets/tip1.jpg" alt="غلاف نصيحة الأربعاء" loading="lazy"></div>
+      <div class="cbody"><span class="tag">كل أربعاء</span><h3>سطر الأربعاء</h3><p>تريك برمجة واحد بيخلي كودك أقصر وأنظف.</p></div></a>
+    <a class="card" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener">
+      <div class="thumb"><img src="assets/reel01-cover.jpg" alt="غلاف ريل" loading="lazy"></div>
+      <div class="cbody"><span class="tag">سبت وجمعة · ريلز</span><h3>AI هالأسبوع + Productivity</h3><p>أهم أدوات وأخبار AI، وأتمتة بتوفّرلك ساعات.</p></div></a>
+  </div>
+</div></section>
+
+<section id="services" class="svc"><div class="wrap">
+  <div class="sh"><div><small class="mono">$ services --list</small><h2>شو منبني إلك</h2></div>
+    <p>نفس الأدوات اللي بتشغّل هالصفحة، منبنيها لمشروعك أو شغلك.</p></div>
+  <div class="grid3">
+    <div class="card"><div class="ico"><svg class="i" viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4"/><path d="M8 9l2 2 4-4"/></svg></div>
+      <h3>أتمتة سوشال ميديا</h3><p>صفحة بتنشر لحالها بمحتواك وهويتك.</p>
+      <ul><li>توليد وتصميم المحتوى</li><li>جدولة ونشر تلقائي</li><li>تقارير أداء</li></ul></div>
+    <div class="card"><div class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4M9 14h.01M15 14h.01"/></svg></div>
+      <h3>بوتات وأدوات AI</h3><p>مساعد ذكي بيشتغل على بياناتك وأنظمتك.</p>
+      <ul><li>بوت رد على العملاء</li><li>ربط مع CRM وأدواتك</li><li>أتمتة المهام المتكررة</li></ul></div>
+    <div class="card"><div class="ico"><svg class="i" viewBox="0 0 24 24"><rect x="2" y="4" width="14" height="12" rx="2"/><rect x="16" y="8" width="6" height="12" rx="1.5"/><path d="M6 20h6"/></svg></div>
+      <h3>مواقع وتطبيقات</h3><p>من الفكرة لحد ما يكون بإيد المستخدم.</p>
+      <ul><li>مواقع ولوحات تحكم</li><li>تطبيقات Android وiOS</li><li>تصميم UI/UX</li></ul></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sh"><div><small class="mono">$ cat how-it-works.md</small><h2>كيف بتشتغل الصفحة</h2></div>
+    <p>نظام حقيقي مش شعار: كل خطوة أوتوماتيك، وفي إنسان بيوافق قبل النشر.</p></div>
+  <div class="steps">
+    <div class="step"><div class="n mono">01</div><h4>فكرة</h4><p>خطة محتوى شهرية، وأخبار طازة كل أسبوع.</p></div>
+    <div class="step"><div class="n mono">02</div><h4>كتابة وتصميم</h4><p>الـ AI بيكتب، والقوالب بتطلع البوست بهوية الصفحة.</p></div>
+    <div class="step"><div class="n mono">03</div><h4>مراجعة</h4><p>موافقة بشرية بضغطة قبل أي نشر.</p></div>
+    <div class="step"><div class="n mono">04</div><h4>نشر</h4><p>GitHub Actions بينشر بموعده على انستجرام.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div>
+      <small class="mono" style="color:#2B0F05">$ request --automation</small>
+      <h2>بدك نظام<br>متل هاد؟</h2>
+      <p class="lead">احكيلنا عن فكرتك بسطرين، ومنرجعلك خلال يوم بخطة واضحة وتكلفة تقريبية.</p>
+      <ul><li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>استشارة أولى مجانية</li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>حلول عملية بدون تعقيد</li>
+          <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>منحكي عربي، ومنفهم سوقك</li></ul>
+    </div>
+    <form action="https://formsubmit.co/ahmed.abo.showayb@gmail.com" method="POST">
+      <div class="ok">وصلنا طلبك ✓ منرد عليك على الإيميل خلال يوم.</div>
+      <div class="row2">
+        <div><label for="n">الاسم</label><input id="n" name="name" required placeholder="اسمك"></div>
+        <div><label for="e">الإيميل</label><input id="e" type="email" name="email" required placeholder="name@email.com"></div>
+      </div>
+      <div><label for="t">نوع المشروع</label>
+        <select id="t" name="type" required><option value="" disabled selected>اختار</option><option>أتمتة سوشال ميديا</option><option>بوت أو أداة AI</option><option>موقع أو تطبيق</option><option>شي تاني</option></select></div>
+      <div><label for="m">الفكرة</label><textarea id="m" name="message" required placeholder="شو بدك نبني؟"></textarea></div>
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+      <input type="hidden" name="_subject" value="طلب جديد من صفحة كود ع الماشي">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://ahmedaboshowayb-del.github.io/code3almashi-media/?sent=1#contact">
+      <button class="btn btn-o" type="submit">ابعت الطلب
+        <svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
+      <p class="note">بياناتك بتوصلنا بس، وما منشاركها مع حدا.</p>
+    </form>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 كود ع الماشي · صُنعت ع الماشي <span class="mono">&lt;/&gt;</span></span>
+  <div class="soc">
+    <a href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".5"/></svg></a>
+    <a href="https://github.com/ahmedaboshowayb-del" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.4 6.4-1.5 6.4-6.8a5.3 5.3 0 0 0-1.5-3.7 4.9 4.9 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.3 1.9 5.1 2.3 5.1 2.3a4.9 4.9 0 0 0-.1 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.3 3.3 6.4 6.4 6.8a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a>
+  </div>
+</div></footer>
+
+<script>
+if(new URLSearchParams(location.search).get('sent')){document.body.classList.add('sent');}
+</script>
+</body>
+</html>
