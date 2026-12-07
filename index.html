@@ -102,6 +102,9 @@ textarea{min-height:110px;resize:vertical}
 .note{font-size:13px;color:var(--m);text-align:center}
 .ok{display:none;background:#2EE6D61a;border:1px solid #2EE6D655;color:var(--cy);border-radius:14px;padding:14px 16px;font-weight:500}
 body.sent .ok{display:block}
+.err{display:none;background:#E24B4A1a;border:1px solid #E24B4A55;color:#F09595;border-radius:14px;padding:12px 16px}
+body.fail .err{display:block}
+button:disabled{opacity:.6;cursor:wait}
 footer{padding:40px 0 50px;color:var(--m);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;border-top:1px solid var(--b);padding-top:28px}
 footer .soc{display:flex;gap:10px}
@@ -198,7 +201,7 @@ footer .soc a:hover{color:var(--o);border-color:var(--o)}
           <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>من الفكرة لحد التسليم</li>
           <li><svg class="i" viewBox="0 0 24 24"><path d="M5 12l5 5L19 7"/></svg>منحكي عربي، ومنفهم سوقك</li></ul>
     </div>
-    <form action="https://formsubmit.co/ahmed.abo.showayb@gmail.com" method="POST">
+    <form id="cf" action="https://api.web3forms.com/submit" method="POST">
       <div class="ok">وصلنا طلبك ✓ منرجعلك على الإيميل بأقرب وقت.</div>
       <div class="row2">
         <div><label for="n">الاسم</label><input id="n" name="name" required placeholder="اسمك"></div>
@@ -207,12 +210,12 @@ footer .soc a:hover{color:var(--o);border-color:var(--o)}
       <div><label for="t">نوع المشروع</label>
         <select id="t" name="type" required><option value="" disabled selected>اختار</option><option>أتمتة سوشال ميديا</option><option>بوت أو أداة AI</option><option>موقع أو تطبيق</option><option>شي تاني</option></select></div>
       <div><label for="m">الفكرة</label><textarea id="m" name="message" required placeholder="شو بدك نبني؟"></textarea></div>
-      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
-      <input type="hidden" name="_subject" value="طلب جديد من صفحة كود ع الماشي">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://ahmedaboshowayb-del.github.io/code3almashi-media/?sent=1#contact">
-      <button class="btn btn-o" type="submit">ابعت الطلب
+      <input type="hidden" name="access_key" value="9d7b53d1-a183-4f10-9a2c-77b7ece25f71">
+      <input type="hidden" name="subject" value="طلب جديد من صفحة كود ع الماشي">
+      <input type="hidden" name="from_name" value="صفحة كود ع الماشي">
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <div class="err" id="ce">ما زبط الإرسال. جرّب كمان مرة بعد شوي.</div>
+      <button class="btn btn-o" type="submit" id="cb">ابعت الطلب
         <svg class="i" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></button>
       <p class="note">بياناتك بتوصلنا إحنا بس، وما منشاركها مع حدا.</p>
     </form>
@@ -228,7 +231,17 @@ footer .soc a:hover{color:var(--o);border-color:var(--o)}
 </div></footer>
 
 <script>
-if(new URLSearchParams(location.search).get('sent')){document.body.classList.add('sent');}
+const cf=document.getElementById('cf'),cb=document.getElementById('cb');
+cf.addEventListener('submit',async e=>{
+  e.preventDefault(); if(cf.botcheck.checked) return;
+  document.body.classList.remove('sent','fail'); cb.disabled=true;
+  try{
+    const r=await fetch(cf.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(cf)});
+    const j=await r.json(); if(!j.success) throw 0;
+    cf.reset(); document.body.classList.add('sent'); cf.scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(_){document.body.classList.add('fail');}
+  cb.disabled=false;
+});
 </script>
 </body>
 </html>
