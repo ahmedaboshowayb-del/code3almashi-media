@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>كود ع الماشي | برمجة و AI</title>
+<meta name="description" content="برمجة وAI بالعامي، ع الماشي. بايثون من الصفر، أدوات AI، وأتمتة.">
+<meta property="og:title" content="كود ع الماشي"><meta property="og:description" content="برمجة وAI بالعامي، ع الماشي"><meta property="og:image" content="avatar.png"><link rel="icon" href="avatar.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}:root{--o:#FF5B1F;--n:#0B1023}
+body{background:var(--n);color:#fff;font-family:'IBM Plex Sans Arabic',sans-serif}
+.hero{background:var(--o);color:var(--n);padding:44px 24px 70px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(#0000001c 1.5px,transparent 1.5px);background-size:22px 22px}
+.top{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center}
+.logo{width:56px;height:56px;border-radius:50%;background:var(--n);color:var(--o);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:26px}
+.hd{font-family:'JetBrains Mono';font-size:14px;direction:ltr}
+h1{position:relative;z-index:1;font-size:54px;line-height:1.1;margin-top:34px}
+h1 span{color:#fff}
+.sub{position:relative;z-index:1;font-size:18px;margin-top:14px;color:#2B0F05;line-height:1.6}
+.wrap{padding:0 18px 40px;margin-top:-38px;position:relative;z-index:2;max-width:480px;margin-inline:auto}
+.card{background:#121937;border:1.5px solid #26305C;border-radius:22px;padding:20px}
+.k{font-family:'JetBrains Mono';color:var(--o);font-size:13px;direction:ltr;text-align:left}
+.card h2{font-size:24px;margin-top:6px}.card p{color:#AEB4C8;font-size:15px;margin-top:4px;line-height:1.6}
+form{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+input,textarea,select{background:var(--n);border:1.5px solid #26305C;border-radius:12px;padding:13px 14px;color:#fff;font:inherit;font-size:15px}
+textarea{min-height:90px;resize:vertical}
+button{background:var(--o);color:var(--n);border:0;border-radius:12px;padding:15px;font:inherit;font-weight:700;font-size:17px}
+.row{display:flex;gap:10px;margin-top:12px}
+a.mini{flex:1;background:#121937;border:1.5px solid #26305C;border-radius:18px;padding:16px;color:#fff;text-decoration:none}
+a.mini b{display:block;font-size:17px}a.mini small{color:#AEB4C8;font-size:13px}
+a.mini .k{margin-bottom:8px}
+.msg{margin-top:12px;font-size:15px;line-height:1.6;display:none}.msg.ok{display:block;color:#2EE6D6}.msg.err{display:block;color:#F09595}button:disabled{opacity:.6}
+.hp{display:none}
+footer{text-align:center;color:#5f6890;font-size:13px;margin-top:26px}
+</style></head><body>
+<div class="hero"><div class="top"><div class="logo">ك_</div><div class="hd">@code.3almashi</div></div>
+<h1>كود<br><span>ع الماشي.</span></h1><p class="sub">برمجة وAI بالعامي. والصفحة كلها شغّالة أوتوماتيك بنظام بنيناه.</p></div>
+<div class="wrap">
+<div class="card"><div class="k">$ request --automation</div><h2>بدك نظام متل هاد؟</h2><p>أتمتة، بوتات AI، تطبيقات ويب وموبايل. احكيلنا شو بدك، ومنرد عليك خلال يوم.</p>
+<form id="f"><input name="name" placeholder="اسمك" required><input type="email" name="email" placeholder="إيميلك" required><select name="type" required><option value="" disabled selected>شو نوع المشروع؟</option><option>أتمتة سوشال ميديا</option><option>بوت أو أداة AI</option><option>موقع أو تطبيق</option><option>شي تاني</option></select><textarea name="message" placeholder="احكيلنا باختصار عن فكرتك" required></textarea><input class="hp" name="_honey" tabindex="-1" autocomplete="off"><button id="sb">ابعت الطلب ←</button></form><div class="msg" id="m"></div></div>
+<div class="row"><a class="mini" href="https://www.instagram.com/code.3almashi/" target="_blank" rel="noopener"><div class="k">01</div><b>بايثون من الصفر</b><small>كل اثنين</small></a><a class="mini" href="https://github.com/ahmedaboshowayb-del" target="_blank" rel="noopener"><div class="k">&lt;/&gt;</div><b>GitHub</b><small>الكود المفتوح</small></a></div>
+<footer>صُنعت ع الماشي</footer></div><script>
+const ENDPOINT="https://formsubmit.co/ajax/ahmed.abo.showayb@gmail.com";
+const f=document.getElementById('f'),m=document.getElementById('m'),sb=document.getElementById('sb');
+f.addEventListener('submit',async e=>{e.preventDefault();if(f._honey.value)return;sb.disabled=true;sb.textContent='عم نبعت…';m.className='msg';
+ const d=Object.fromEntries(new FormData(f));delete d._honey;d._subject='طلب جديد من صفحة كود ع الماشي: '+d.type;d._template='table';
+ try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+  if(!r.ok)throw 0;f.reset();m.textContent='وصلنا طلبك ✓ منرد عليك على الإيميل خلال يوم.';m.className='msg ok';}
+ catch(_){m.textContent='صار خطأ بالإرسال. جرّب كمان مرة بعد شوي.';m.className='msg err';}
+ sb.disabled=false;sb.textContent='ابعت الطلب ←';});
+</script></body></html>
